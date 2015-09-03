@@ -4,8 +4,6 @@
   </a>
 </p>
 
-<br>
-
 # About
 Oh My Fish! is an all-purpose framework and package manager for the [fishshell](http://fishshell.com/). It looks after your configuration and packages. It's lightining fast and easy to use.
 
