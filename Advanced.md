@@ -30,7 +30,7 @@ Everytime a package/theme is installed or removed the `bundle` file is updated. 
 
 The core library is a minimum set of basic utility functions that extend your shell.
 
-+ [See the documentation](/lib/README.md).
++ [See the documentation](https://github.com/oh-my-fish/oh-my-fish/blob/master/lib/README.md).
 
 
 ## Packages
