@@ -1,5 +1,7 @@
 Contributions of patches to Oh My Fish are very welcome, and should be made through the Pull Request mechanism via Github. Although this page explains the steps that a pull request goes through, note that this is primarily just an organisational structure and not a rigid set of rules.
 
+## Submission
+
 When submitted, the pull request will automatically notify members of the organisation: a.k.a the core team. Members of the core team must also pull requests to submit patches.
 
 Pulls must always follow code style, employ good english and be well separated in logical commits. If a pull don't pass this requirements, core team can impose a veto on the merge --- accompanied with specific feedback as to why the pull would be bad to accept.
