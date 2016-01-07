@@ -5,14 +5,14 @@
 </p>
 
 # About
-Oh My Fish! is an all-purpose framework and package manager for the [fishshell](http://fishshell.com/). It looks after your configuration and packages. It's lightining fast and easy to use.
+Oh My Fish! is an all-purpose framework and package manager for the [fishshell](http://fishshell.com/). It looks after your configuration and packages. It's lightning fast and easy to use.
 
-If you want to contribute your own packages, submit bugfixes, etc., fork and send us a [PR](https://github.com/oh-my-fish/oh-my-fish/fork).
+If you want to contribute your own packages, submit bugfixes, etc., then fork and send us a [PR](https://github.com/oh-my-fish/oh-my-fish/fork).
 
 
 # Install
 
 ```fish
-curl -L github.com/oh-my-fish/oh-my-fish/raw/master/bin/install | sh
+curl -L github.com/oh-my-fish/oh-my-fish/raw/master/bin/install | fish
 omf help
 ```
