@@ -4,10 +4,7 @@ Quite a few OMF themes show Git repository information in their prompts, which r
 
 There are multiple reasons why this can happen: you have huge Git repos, running over a slow file system, or even [Windows-specific Git issues](#everything-is-broken-on-windows).
 
-Related issues:
-
-- https://github.com/oh-my-fish/oh-my-fish/issues/598
-- https://github.com/oh-my-fish/oh-my-fish/issues/605
+[See related issues](https://github.com/oh-my-fish/oh-my-fish/issues?utf8=%E2%9C%93&q=label%3Agit)
 
 ## Everything is broken on Windows
 
@@ -21,16 +18,4 @@ In general, we've improved the installer over the years to catch these kinds of 
 - Make sure commands like `sort` are POSIX-compatible, and not the DOS versions of the command with the same name.
 - Never use `autocrlf`!
 
-Related issues:
-
-- https://github.com/oh-my-fish/oh-my-fish/issues/367
-- https://github.com/oh-my-fish/oh-my-fish/issues/425
-- https://github.com/oh-my-fish/oh-my-fish/issues/467
-- https://github.com/oh-my-fish/oh-my-fish/issues/496
-- https://github.com/oh-my-fish/oh-my-fish/issues/545
-- https://github.com/oh-my-fish/oh-my-fish/issues/565
-- https://github.com/oh-my-fish/oh-my-fish/issues/566
-- https://github.com/oh-my-fish/oh-my-fish/issues/575
-- https://github.com/oh-my-fish/oh-my-fish/issues/576
-- https://github.com/oh-my-fish/oh-my-fish/issues/597
-- https://github.com/oh-my-fish/oh-my-fish/issues/598
+[See related issues](https://github.com/oh-my-fish/oh-my-fish/issues?utf8=%E2%9C%93&q=label%3Awindows)
