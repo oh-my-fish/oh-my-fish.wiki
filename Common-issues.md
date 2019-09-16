@@ -19,3 +19,28 @@ In general, we've improved the installer over the years to catch these kinds of 
 - Never use `autocrlf`!
 
 [See related issues](https://github.com/oh-my-fish/oh-my-fish/issues?utf8=%E2%9C%93&q=label%3Awindows)
+
+## Why is there an `[I]` in my prompt?
+
+That `[I]` is a built-in Fish indication that you're in vi "insert mode" and is not part of an Oh My Fish theme. You can read more about Fish vi mode here: https://fishshell.com/docs/current/index.html#vi-mode
+
+If this isn't intentional, you can call `fish_default_key_bindings` to go back to normal. If you are intentionally using insert mode, and just want to remove the indicator, you can do that by overriding `fish_mode_prompt`. For example, this will disable all mode prompts entirely:
+
+```fish
+function fish_mode_prompt; end
+```
+
+or something like this will let you show the mode prompt only when it's not insert mode:
+
+```fish
+function fish_mode_prompt
+  switch $fish_bind_mode
+    case insert
+      # do nothing
+    case '*'
+      fish_default_mode_prompt
+  end
+end
+```
+
+[See related issues](https://github.com/oh-my-fish/oh-my-fish/issues?q=is%3Aissue+label%3Avi-mode)
