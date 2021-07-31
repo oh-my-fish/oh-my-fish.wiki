@@ -44,3 +44,23 @@ end
 ```
 
 [See related issues](https://github.com/oh-my-fish/oh-my-fish/issues?q=is%3Aissue+label%3Avi-mode)
+
+## Oh My Fish fails to install on OpenWRT
+
+When installing Oh My Fish on OpenWRT, make sure to install some dependencies first:
+
+- `curl` (optional, only for online installation, with SSL support)
+- `fold`
+- `git` (with SSL support)
+
+To install them, run:
+
+    opkg install coreutils-fold curl git git-http
+
+`curl` might probably need `libwolfsslX.Y.Z.xyz` to be installed. For example:
+
+    opkg install libwolfssl4.7.0.ba20a816
+
+Check https://openwrt.org/packages/start for more information.
+
+[See related issue](https://github.com/oh-my-fish/oh-my-fish/issues/776)
