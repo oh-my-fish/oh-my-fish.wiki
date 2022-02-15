@@ -1,6 +1,6 @@
 ## Pacman PKGBUILD
 
-```PKGBUILD
+```bash
 # Maintainer: Iaroslav Sorokin <iaroslav.sorokin@gmail.com>
 
 pkgbase=oh-my-fish
