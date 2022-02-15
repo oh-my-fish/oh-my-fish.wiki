@@ -29,18 +29,18 @@ pkgver() {
 }
 
 check() {
-    cd "$pkgname-$pkgver"
-    fish --no-execute bin/install
-    fish --private bin/install --check
+  cd "$pkgname-$pkgver"
+  fish --no-execute bin/install
+  fish --private bin/install --check
 }
 
 package() {
-	cd "$pkgname-$pkgver"
-    fish --private bin/install --offline \
-        --noninteractive \
-        --verbose \
-        --channel=stable \
-        --path="$pkgdir/usr/share/omf"
+  cd "$pkgname-$pkgver"
+  fish --private bin/install --offline \
+    --noninteractive \
+    --verbose \
+    --channel=stable \
+    --path="$pkgdir/usr/share/omf"
 }
 
 ```
